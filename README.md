@@ -16,7 +16,7 @@ or **Run Test** above a test method.
 
 ## Inputs
 
-Put your input in `inputs/dayNN.txt` (git-ignored), or let it download automatically:
+Put your input in `inputs/dayNN.txt` or `inputs/dayN.txt` (git-ignored), or let it download automatically:
 copy the `session` cookie from adventofcode.com (browser dev tools, Application, Cookies) into
 
 ```

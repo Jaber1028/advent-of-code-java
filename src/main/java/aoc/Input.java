@@ -26,6 +26,10 @@ public final class Input {
 
     public static String forDay(int day) {
         Path file = INPUT_DIR.resolve("day%02d.txt".formatted(day));
+        Path unpadded = INPUT_DIR.resolve("day%d.txt".formatted(day));
+        if (Files.notExists(file) && Files.exists(unpadded)) {
+            file = unpadded;
+        }
         try {
             if (Files.notExists(file)) {
                 download(day, file);

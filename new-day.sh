@@ -41,6 +41,7 @@ package aoc.day$nn;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 class Day${nn}Test {
@@ -53,12 +54,13 @@ class Day${nn}Test {
 
     @Test
     void part1Example() {
-        assertEquals(0, day.part1(EXAMPLE));
+        assertEquals(0L, ((Number) day.part1(EXAMPLE)).longValue());
     }
 
+    @Disabled("Part 2 unlocks after part 1: paste its example answer here, then remove @Disabled")
     @Test
     void part2Example() {
-        assertEquals(0, day.part2(EXAMPLE));
+        assertEquals(0L, ((Number) day.part2(EXAMPLE)).longValue());
     }
 }
 EOF
