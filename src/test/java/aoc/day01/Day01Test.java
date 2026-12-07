@@ -2,7 +2,6 @@ package aoc.day01;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 class Day01Test {
@@ -40,9 +39,9 @@ class Day01Test {
         assertEquals(186276L, ((Number) day.part1(EXAMPLE)).longValue());
     }
 
-    @Disabled("Part 2 unlocks after part 1: paste its example answer here, then remove @Disabled")
     @Test
     void part2Example() {
-        assertEquals(0L, ((Number) day.part2(EXAMPLE)).longValue());
+        // Same example. Three least common IDs: 55 (once), 45 (twice), 78 (3 times); 55 * 45 * 78 = 193050.
+        assertEquals(193050L, ((Number) day.part2(EXAMPLE)).longValue());
     }
 }
